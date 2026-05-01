@@ -1,0 +1,64 @@
+/*adding the darkmode variables*/
+:root {
+  --bg-color: linear-gradient(to right, #efefef, #eeeded);
+  --text-color: rgba(15, 15, 68, 0.817);
+  --header-bg: #3c0000;
+    --txt-col:black;
+   --title-color:#776c52d8;
+  --nav-link: rgba(255, 255, 255, 0.847);
+  --card-bg: #fff;
+  --card-shadow: grey;
+  --icon-bg: rgba(0, 0, 0, 0.639);
+  --icon-fav: rgb(255, 255, 255);
+  --icon-sale: rgba(199, 33, 33, 0.742);
+  --icon-best: rgba(57, 158, 27, 0.742);
+  --rating-color: rgba(4, 37, 73, 0.696);
+  --stock-color: rgb(19, 94, 19);
+  --search-bg: rgba(81, 104, 86, 0.779);
+  --no-match-color: #5b1b1b;
+  --explore-color:rgba(55, 71, 55, 0.616);
+  --lia-color:white;
+  --tag-color:black;
+  
+   --news-bg:rgba(234, 230, 226, 0.717); 
+  
+ --beige-card:rgba(231, 228, 227, 0.097);
+ --contact-button-txt:white;
+--bg-menu:white;
+--th-col: #f5f1eb;
+--btn-bg:black;
+--btn-txt:white;
+
+}
+
+body.dark-mode {
+  --bg-color: rgba(0, 0, 0, 0.894);
+  --text-color: #ffffff;
+  --header-bg: rgba(255, 255, 255, 0.9);
+  --nav-link: #000000;
+  --card-bg: #1e1e1e;
+  --card-shadow: rgba(0, 0, 0, 0.308);
+  --icon-bg: rgba(251, 251, 251, 0.793);
+  --icon-fav: #c81515;
+  --icon-sale: rgba(248, 242, 242, 0.721);
+  --icon-best: rgba(99, 199, 99, 0.906);
+  --rating-color: #5494d8;
+  --stock-color: #589458;
+  --search-bg: rgba(26, 129, 26, 0.7);
+  --no-match-color: #ff8888;
+  --explore-color:rgb(253, 253, 253);
+  --lia-color:rgb(0, 0, 0);
+  --tag-color:rgb(255, 255, 255);
+ --title-color:rgb(230, 227, 227);
+    --sub-head:rgb(231, 229, 226);
+    --news-bg:  rgba(20, 20, 20, 0.06);
+   --beige-card: rgba(20, 20, 20, 0.06);
+     --txt-col:white;
+      --contact-button-txt:rgb(0, 0, 0);
+      --bg-menu:black;
+      --th-col:rgba(52, 51, 51, 0.248);
+      --btn-bg:rgb(255, 255, 255);
+--btn-txt:rgb(0, 0, 0);
+      
+ 
+}

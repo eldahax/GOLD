@@ -1,0 +1,79 @@
+main{
+    margin-top: 100px;
+    padding: 20px;
+    
+    min-height: 100vh;
+}
+
+.title{
+    text-align: center;
+    letter-spacing: 2px;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+.table{
+    width: 85%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow-x: scroll;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.table thead{
+    background: #2c2c2c;
+    color: white;
+    font-weight: bold;
+    
+}
+
+.table th,
+.table td{
+    padding: 14px 18px;
+    text-align: left;
+}
+
+.table tbody tr{
+    border-bottom: 1px solid #eee;
+}
+.acti{
+    display: flex;
+    gap:30px;
+}
+
+
+
+.table tbody tr:hover{
+    background: #f0f0f0;
+    transition: 0.2s;
+}
+
+
+.update{
+    padding: 10px 20px;
+    background-color: rgba(10, 41, 10, 0.882);
+    font-size: 15px;
+    text-decoration: none;
+    color:white;
+    font-weight: 700;
+    border-radius: 10px;
+}
+input[type='submit']{
+     padding: 10px 27px;
+    background-color: rgb(137, 7, 7);
+    font-size: 15px;
+    text-decoration: none;
+    color:white;
+    font-weight: 700;
+    border-radius: 10px;   
+    box-shadow: none;
+    cursor: pointer;
+}
+
+.create{
+    color: #eee;
+    text-decoration: none;
+    font-size: 12px;
+}

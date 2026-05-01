@@ -1,0 +1,78 @@
+/* Minimal Form Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.button {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.button .back {
+    background-color: #eee;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.button .back:hover {
+    background-color: #ddd;
+}
+
+.holder form {
+    display: flex;
+    flex-direction: column;
+}
+
+.holder input[type="text"],
+.holder input[type="file"],
+.holder input[type="email"],#email{
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.holder input[type="submit"] {
+    padding: 10px;
+    border: none;
+    background-color: #333;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.holder input[type="submit"]:hover {
+    background-color: #555;
+}
+
+span {
+    font-size: 15px;
+    color: red;
+    margin-bottom: 10px;
+    display: block;
+}
+.Error{
+    background: 1px solid red;
+}

@@ -1,0 +1,131 @@
+.container {
+  display: flex;
+  width: 90%;
+  margin: 75px auto;
+  gap: 40px;
+}
+
+.left {
+  width: 40%;
+}
+
+.left h2 {
+  font-size: 28px;
+  font-weight: 300;
+  line-height: 1.4;
+  letter-spacing: 1px;
+}
+
+.label {
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.right {
+  width: 60%;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #aaa;
+  background: transparent;
+  font-size: 14px;
+  outline: none;
+}
+
+textarea {
+  height: 150px;
+  resize: none;
+}
+
+button {
+  width: 150px;
+  padding: 12px;
+  background: #ffffff;
+  color: #110a0a;
+  font-weight: 800;
+  box-shadow: 0px 1px 4px grey;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-top: 10px;
+}
+
+.iframee{
+    width: 97%;
+    height: 50vh;
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.iframee iframe{
+    width: 100%;
+    height: 100%;
+}
+
+.iframee .rr{
+   
+    text-align: start;
+}
+.rr p{
+ margin-top: 30px;
+ color:rgb(75, 74, 74);
+}
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+  .iframee{
+    flex-direction: column;
+  }
+  iframe{
+    width: 70%;
+    margin: 0px auto;
+  }
+  .rr{
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+}
+
+form div {
+  display: none;
+}
+form .Error {
+  display: block;
+
+  color: rgb(189, 18, 18);
+}
+input.Error:focus,
+.textarea.Error:focus {
+  outline: 2px;
+  border-color: #da0000;
+  transform: translateY(-2px);
+  transition: all 0.2s ease;
+}
+input.Error,
+textarea.Error {
+  border: 2px solid red;
+}
+input.Error::placeholder,
+textarea.Error::placeholder {
+  color: red;
+}

@@ -1,0 +1,268 @@
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+
+body,
+html {
+  overflow-x: hidden;
+}
+
+body {
+  background: linear-gradient(to right, #efefef, #eeeded);
+  font-family: "Bebas Neue", sans-serif;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+nav {
+  width: 100%;
+  height: 60px;
+  padding:20px 40px 20px 10px;
+  background-color: #ffffff5b;
+  display: flex;
+  color: black !important;;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+
+nav  h3 {
+   
+  cursor: pointer;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  letter-spacing: 8px;
+  font-size: 20px;
+  font-weight: 900;
+  color: rgba(0, 0, 0, 0.836);
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 0px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.847) !important;
+  cursor: pointer;
+ 
+  display: block;
+  font-weight: 600;
+  transition: 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+  transform: translateY(-4px);
+}
+
+.footer {
+  background: #000000;
+  padding: 60px 8%;
+  margin: 0px auto;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  margin-bottom: 15px;
+  color: #eeeded;
+}
+
+.footer-section .email {
+  text-align: start;
+  color: #eeeded;
+}
+.footer-section p{
+    color: #eeeded;
+    margin-bottom: 10px;
+}
+
+.footer-logo {
+  font-size: 28px;
+  letter-spacing: 1px;
+  text-align: start;
+}
+
+.footer-desc {
+  color: #ffffff;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.footer-socials a {
+  color: #ffffff;
+  font-size: 20px;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #ffffff !important;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #000000;
+}
+
+.footer-socials img {
+  width: 30px;
+  height: 30px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid #ffffff;
+  padding-top: 15px;
+  color: #ffffffee;
+  font-size: 14px;
+}
+
+#menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+#menu li a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+
+#menu li .ic.hide {
+  display: none; /* hide by default */
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+#menu li .ic.hide img {
+  width: 20px;
+  height: 20px;
+}
+
+#menu li .ic.hide p.li.b {
+  margin: 0;
+}
+
+#burger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: rgb(0, 0, 0);
+}
+
+.li > a {
+  text-decoration: none;
+  color: white;
+  border: 1px solid white;
+  padding: 8px 30px;
+}
+
+.li.b > a {
+  text-decoration: none;
+  color: rgb(7, 7, 7)!important;
+  border: 2px solid black;
+  font-weight: 900;
+  padding: 5px 30px;
+}
+.lib>a{
+  text-decoration: none;
+  color: #000000;
+  font-weight: 700;
+  font-size: 14px;
+}
+.lib{
+    text-decoration: none;
+  color: rgb(7, 7, 7)!important;
+  
+  font-weight: 900;
+  padding: 5px 10px;
+}
+
+.ic-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap:12px;
+}
+
+nav .ic img {
+  width: 30px;
+  height: 26px;
+  cursor: pointer;
+  padding: 0px;
+}
+
+.logout {
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 17px;
+  color: var(--bg-menu);
+}
+
+@media (max-width: 1050px) {
+  #burger {
+    display: block;
+  }
+
+  .ic-row {
+    display: none !important;
+  }
+
+  #menu {
+    display: none;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.922);
+    position: absolute;
+    top: 60px;
+    color: #000000!important;
+    right: 0;
+    width: 100%;
+    padding: 15px;
+    gap: 10px;
+  }
+
+  #menu.show {
+    display: flex;
+  }
+
+  #menu.show li.l a {
+    color: black !important;
+  }
+
+  #menu.show li .ic.hide {
+    display: flex !important;
+  }
+}
